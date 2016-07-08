@@ -11,4 +11,5 @@ Verhältnismäßig einfach ließe sich dies mit gängigen Tabellenkalkulationen 
 - [Versionsgeschichte](http://intern1.skgb.de/bugs/set_project.php?project_id=14&ref=/bugs/changelog_page.php) lesen
 - [ältere Versionen](http://intern1.skgb.de/digest/temp-offline/?C=M;O=D) laden (in SKGB-intern)
 - [geplante Features](http://intern1.skgb.de/bugs/set_project.php?project_id=14&ref=/bugs/roadmap_page.php) ansehen
-- [Liste bekannter Probleme](http://intern1.skgb.de/bugs/set_project.php?project_id=14&ref=/bugs/view_all_bug_page.php)
+- [Liste bekannter Probleme / Bugtracker](http://intern1.skgb.de/bugs/set_project.php?project_id=14&ref=/bugs/view_all_bug_page.php)
+- [API-Dokumentation / Javadoc](http://intern1.skgb.de/temp-offline-doc/) (unvollständig)
